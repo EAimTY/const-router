@@ -1,0 +1,24 @@
+[package]
+name = "const-router"
+version = "0.1.0"
+authors = ["EAimTY <ea.imty@gmail.com>"]
+edition = "2024"
+description = "Compile-time string-key router with Tower service integration."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/EAimTY/const-router"
+readme = "README.md"
+keywords = ["router", "routing", "tower", "http", "macro"]
+categories = ["asynchronous", "network-programming", "web-programming"]
+
+[workspace]
+resolver = "3"
+members = ["const-router-macros"]
+
+[features]
+default = []
+http = ["dep:http"]
+
+[dependencies]
+const-router-macros = { path = "const-router-macros" }
+http = { version = "1.4.0", default-features = false, features = ["std"], optional = true }
+tower-service = { version = "0.3.3", default-features = false }

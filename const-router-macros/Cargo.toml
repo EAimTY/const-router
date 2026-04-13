@@ -1,0 +1,18 @@
+[package]
+name = "const-router-macros"
+version = "0.1.0"
+authors = ["EAimTY <ea.imty@gmail.com>"]
+edition = "2024"
+description = "Procedural macros for const-router."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/EAimTY/const-router"
+keywords = ["router", "routing", "macro", "proc-macro"]
+categories = ["development-tools::procedural-macro-helpers"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = { version = "1.0.106", default-features = false, features = ["proc-macro"] }
+quote = { version = "1.0.45", default-features = false }
+syn = { version = "2.0.117", default-features = false, features = ["clone-impls", "full", "parsing", "printing"] }
